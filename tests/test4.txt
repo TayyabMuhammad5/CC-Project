@@ -1,0 +1,16 @@
+123abc
+456.78.90
+'aa'
+'\x'
+@
+#
+$
+' 
+'\
+
+identifierValid
+true
+false
+
+// valid comment
+// another comment
