@@ -121,3 +121,42 @@ finish
 ## This is a single-line comment
 #* This is a multi-line
    comment block *#
+
+7. Compilation and Execution Instructions
+Prerequisites
+Java Development Kit (JDK) 8 or higher installed.
+
+JFlex installed (for Part 2 compilation).
+
+Part 1: Manual Scanner Execution
+Open terminal in the src/ directory.
+
+Compile the Java files:
+
+Bash
+javac ManualScanner.java Token.java TokenType.java SymbolTable.java ErrorHandler.java ErrorType.java
+Run the scanner against a test file (e.g., test1.lang in the tests directory):
+
+Bash
+java ManualScanner ../tests/test1.lang
+Part 2: JFlex Scanner Execution
+Open terminal in the src/ directory.
+
+Generate the lexer using JFlex:
+
+Bash
+jflex Scanner.flex
+Compile the generated Yylex.java and required files:
+
+Bash
+javac Yylex.java Token.java TokenType.java Main.java
+Run the scanner against a test file:
+
+Bash
+java Main ../tests/test1.lang
+8. Team Members
+
+Muhammad Tayyab - 23i-0738 
+
+
+Abdul Mateen    - 23i-0752
